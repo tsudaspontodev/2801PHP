@@ -25,6 +25,7 @@
                 echo "<tr>";
                 echo "<td>" . $linha['nome'] . "</td>";
                 echo "<td>" . $linha['email'] . "</td>";
+                echo "<td> <a href = excluir.php?id=" . $linha['id'] . "' class='btn-excluir'>excluir</a></td>";
                 echo "</tr>";
             }
             ?>
